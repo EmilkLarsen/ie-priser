@@ -1,13 +1,13 @@
 {
- "date": "2026-12-17",
- "total_rows": 23989,
+ "date": "2026-12-18",
+ "total_rows": 24008,
  "chains": {
   "woodies_ie": {
-   "products": 21287,
+   "products": 20575,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 49,
-   "seconds": 11034.9
+   "expired": 31,
+   "seconds": 10147.2
   }
  }
 }
